@@ -1,0 +1,14 @@
+/* Hilangkan "Discover your application!" */
+[data-testid="guided-tour"] {
+  display: none !important;
+}
+
+/* Hilangkan "Your tasks" */
+[data-testid="home-cta"] {
+  display: none !important;
+}
+
+/* Hilangkan Quick Links jika perlu */
+[data-testid="quick-links"] {
+  display: none !important;
+}

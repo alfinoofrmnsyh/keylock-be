@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_sections_process_sections",
+  "info": {
+    "displayName": "Process Section"
+  },
+  "options": {},
+  "attributes": {
+    "steps": {
+      "type": "component",
+      "component": "elements.process-step",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

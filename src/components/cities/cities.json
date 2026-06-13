@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_cities_cities",
+  "info": {
+    "displayName": "cities"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "lng": {
+      "type": "string"
+    },
+    "lat": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

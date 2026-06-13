@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_testimonial_card_testimonials",
+  "info": {
+    "displayName": "testimonials"
+  },
+  "options": {},
+  "attributes": {
+    "rating": {
+      "type": "integer"
+    },
+    "quote": {
+      "type": "text"
+    },
+    "name": {
+      "type": "string"
+    },
+    "role_company": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

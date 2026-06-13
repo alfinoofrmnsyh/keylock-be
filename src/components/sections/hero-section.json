@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_sections_hero_sections",
+  "info": {
+    "displayName": "Hero Section"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "cta_text": {
+      "type": "string"
+    },
+    "hero_badge": {
+      "type": "string"
+    },
+    "hero_cta_link": {
+      "type": "string"
+    },
+    "cta_text2": {
+      "type": "string"
+    },
+    "hero_cta_link2": {
+      "type": "string"
+    },
+    "solutions": {
+      "type": "component",
+      "component": "sections.process-section",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

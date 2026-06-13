@@ -1,0 +1,37 @@
+{
+  "collectionName": "components_sections_footer_sections",
+  "info": {
+    "displayName": "Footer Section"
+  },
+  "options": {},
+  "attributes": {
+    "description": {
+      "type": "text"
+    },
+    "address": {
+      "type": "text"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "whatsapp_number": {
+      "type": "string"
+    },
+    "whatsapp_label": {
+      "type": "string"
+    },
+    "google_maps_url": {
+      "type": "text"
+    },
+    "copyright_text": {
+      "type": "string"
+    },
+    "keywords_text": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

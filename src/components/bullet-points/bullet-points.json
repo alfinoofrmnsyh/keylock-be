@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_bullet_points_bullet_points",
+  "info": {
+    "displayName": "bullet_points"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

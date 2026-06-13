@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_advantages_advantages",
+  "info": {
+    "displayName": "advantages"
+  },
+  "options": {},
+  "attributes": {
+    "icon_name": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

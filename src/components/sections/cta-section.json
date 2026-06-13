@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_sections_cta_sections",
+  "info": {
+    "displayName": "Cta Section"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "btn_text1": {
+      "type": "string"
+    },
+    "btn_text2": {
+      "type": "string"
+    },
+    "btn_link1": {
+      "type": "text"
+    },
+    "btn_link2": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

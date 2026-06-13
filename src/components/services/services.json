@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_services_services",
+  "info": {
+    "displayName": "services"
+  },
+  "options": {},
+  "attributes": {
+    "icon_name": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "features": {
+      "type": "component",
+      "component": "features.features",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

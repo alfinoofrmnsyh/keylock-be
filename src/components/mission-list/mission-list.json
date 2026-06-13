@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_mission_list_mission_lists",
+  "info": {
+    "displayName": "mission_list"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
